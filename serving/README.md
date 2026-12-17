@@ -23,16 +23,16 @@ Decision, based on the needs (let's say 80 contacts using each 100 tokens, plus 
 
 ## How to start it
 docker compose up llm containing command block:
-'''yaml
+```yaml
     command: ["-m", "/models/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
               "--host", "0.0.0.0",
               "--port", "8080", "--jinja", "-ngl", "99", -c, "8192"]
-'''
+```
 
 ## How to call it
 Small python call to get the tokens per second used with a small request to the LLM:
 
-'''python
+```python
 import requests  # library for sending web requests
 
 # 1. Where the server listens (same address as in curl)
@@ -55,4 +55,4 @@ data = response.json()
 answer = data["choices"][0]["message"]["content"]
 usage = data["timings"]["predicted_per_second"]
 print(f"reply is:{answer}, consumption per second is: {usage}")
-'''
+```
