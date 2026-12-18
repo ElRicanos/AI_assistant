@@ -1,0 +1,63 @@
+### Explain in 3 sentences what a KV cache is.
+A KV cache, or key-value cache, is a type of data caching mechanism that stores data in a simple key-value pair format, where each piece of data (the value) is associated with a unique key. This allows for fast data retrieval based on the key, making it highly efficient for applications that need quick access to frequently used data.
+
+### List 5 safety checks before a night river crossing.
+Before attempting a night river crossing, it is crucial to perform several safety checks to ensure the safety of all passengers and crew. Here are five key safety checks:
+
+1. **Navigation and Communication Equipment**: Ensure that all necessary navigation and communication equipment is fully charged and operational. This includes GPS, radar, VHF radio, and any other devices that will be used to navigate and communicate during the crossing. It's also important to have a backup power source, such as a battery bank or generator, to maintain these systems in case of a primary power failure.
+
+2. **Life Jackets and Safety Gear**: Verify that all life jackets are properly fitted and accessible. Check that all safety gear, such as life rafts, flares, and rescue equipment, are in good condition and easily accessible. Ensure that all passengers and crew know how to use these safety devices.
+
+3. **Weather and Water Conditions**: Check the weather forecast and water conditions before the crossing. Ensure that the weather is favorable and that the water conditions are safe for the type of vessel being used. Avoid crossing during severe weather conditions, high waves, or strong currents.
+
+4. **Vessel Condition**: Inspect the vessel for any potential issues that could affect its safety, such as loose or damaged equipment, leaks, or mechanical problems. Ensure that the vessel is in good condition and that all safety systems, including the bilge pumps, are functioning correctly.
+
+5. **Passenger and Crew Training**: Ensure that all passengers and crew are familiar with the safety procedures and emergency protocols. Conduct a brief safety briefing before the crossing, covering topics such as how to use life jackets, what to do in case of an emergency, and the location of safety equipment. It's also important to ensure that all crew members are trained in operating the vessel and handling any potential emergencies.
+
+By performing these safety checks, you can significantly reduce the risks associated with a night river crossing and ensure a safer journey for everyone involved.
+
+### Convert 37 knots to km/h and show the calculation.
+Sure! To convert knots to kilometers per hour (km/h), we use the conversion factor that 1 knot is equal to approximately 1.852 km/h.
+
+Here's the calculation:
+
+\[ 37 \text{ knots} \times 1.852 \frac{\text{km/h}}{\text{knot}} = 68.524 \text{ km/h} \]
+
+So, 37 knots is approximately 68.524 km/h.
+
+### Summarize in 2 sentences: Contact A moved north at 12 knots, then stopped at 14:05.
+Contact A traveled north at a speed of 12 knots and then ceased movement at 14:05.
+
+### Write a 4-line status report for a patrol that is 20 minutes late.
+Status update: Patrol unit is 20 minutes late due to unexpected traffic. All officers are en route and will arrive as soon as possible. We apologize for any inconvenience and appreciate your understanding. Safety checks and patrols will commence immediately upon arrival.
+
+### Write a 10 lines poem, ends needs to rhyme and make sense
+In fields of gold, where sunbeams dance and play,
+The wheat waves high, under the blue sky's sway.
+Each stalk a soldier, standing tall and straight,
+Guarding secrets of the earth, in silent debate.
+The breeze whispers, through the golden sea,
+Carrying tales of harvests yet to be.
+And when the day's last light begins to fade,
+The stars appear, in the twilight's glade.
+The wheat and stars, in a dance so fine,
+Under the vast, eternal, starry sign.
+
+### What would you say to a person believing the earth is flat? short answer.
+While I understand your perspective, a large body of scientific evidence supports that the Earth is an oblate spheroid. This is widely accepted by the scientific community based on observations, experiments, and satellite imagery.
+
+### Explain in 4 sentences the French Revolution
+The French Revolution began in 1789 and was a period of radical social and political change in France. It was triggered by a combination of factors, including financial crisis, the influence of Enlightenment ideas, and the absolute power of the monarchy. Key events included the storming of the Bastille, the abolition of the monarchy, and the rise of the Jacobins, who implemented radical reforms but also led to the Reign of Terror. The revolution ultimately transformed France from an absolute monarchy into a republic, though it was marked by significant violence and political upheaval.
+
+### Convert 80 miles per hour in km per hour
+To convert 80 miles per hour to kilometers per hour, you can use the conversion factor that 1 mile is approximately equal to 1.60934 kilometers.
+
+So, for 80 miles per hour:
+
+\[ 80 \text{ miles/hour} \times 1.60934 \text{ km/mile} = 128.7472 \text{ km/hour} \]
+
+Rounded to the nearest whole number, this is approximately 129 kilometers per hour.
+
+### Explain in 3 sentences what are prime numbers
+Prime numbers are natural numbers greater than 1 that have no positive divisors other than 1 and themselves. They include numbers like 2, 3, 5, 7, and 11. These numbers are fundamental in number theory and have various applications in cryptography and computer science.
+
